@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Office Kasganj - उपयोगी कार्यालयी जानकारी, सूचनाएँ और शैक्षिक संसाधन।">
+  <title>Office Kasganj | होम</title>
+  <style>
+    :root {
+      --primary: #174a7e;
+      --accent: #f2a900;
+      --bg: #f4f7fb;
+      --text: #1d2939;
+      --muted: #667085;
+      --white: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, "Noto Sans Devanagari", sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    header {
+      color: var(--white);
+      background: linear-gradient(135deg, #12385f, #2373a8);
+      padding: 34px 18px;
+      text-align: center;
+    }
+    header h1 { margin: 0 0 8px; font-size: clamp(28px, 5vw, 42px); }
+    header p { margin: 0; font-size: 16px; }
+    nav {
+      background: #0e2e4e;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px 22px;
+      padding: 12px;
+    }
+    nav a { color: white; text-decoration: none; font-weight: 600; }
+    nav a:hover { text-decoration: underline; }
+    main { width: min(1000px, 92%); margin: 26px auto; }
+    .welcome, .card {
+      background: var(--white);
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: 0 3px 14px rgba(16, 24, 40, .07);
+      margin-bottom: 18px;
+    }
+    h2 { color: var(--primary); margin-top: 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+    .link-card {
+      display: block;
+      color: var(--primary);
+      background: #eef5fb;
+      border: 1px solid #d7e6f4;
+      border-radius: 10px;
+      padding: 15px;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .link-card span { display: block; color: var(--muted); font-size: 14px; font-weight: 400; margin-top: 4px; }
+    .notice {
+      border-left: 4px solid var(--accent);
+      background: #fff9e8;
+      padding: 12px 14px;
+      border-radius: 6px;
+    }
+    footer {
+      text-align: center;
+      color: #eaf2f8;
+      background: #0e2e4e;
+      padding: 18px;
+      font-size: 14px;
+    }
+    .small { color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Office Kasganj</h1>
+    <p>कार्यालयी जानकारी एवं शैक्षिक संसाधन</p>
+  </header>
+
+  <nav aria-label="मुख्य नेविगेशन">
+    <a href="#home">होम</a>
+    <a href="#notices">सूचनाएँ</a>
+    <a href="#links">महत्वपूर्ण लिंक</a>
+    <a href="#about">हमारे बारे में</a>
+  </nav>
+
+  <main>
+    <section class="welcome" id="home">
+      <h2>आपका स्वागत है</h2>
+      <p>
+        Office Kasganj वेबसाइट पर आपका स्वागत है। यहाँ उपयोगी कार्यालयी जानकारी,
+        शैक्षिक संसाधन और महत्वपूर्ण वेबसाइटों के लिंक एक जगह उपलब्ध कराने का उद्देश्य है।
+      </p>
+      <p class="small">
+        यह एक स्वतंत्र सूचना-साझाकरण वेबसाइट का प्रारंभिक नमूना है। यह किसी सरकारी विभाग
+        की आधिकारिक वेबसाइट नहीं है।
+      </p>
+    </section>
+
+    <section class="card" id="notices">
+      <h2>नवीनतम सूचनाएँ</h2>
+      <div class="notice">
+        <strong>अभी कोई सूचना प्रकाशित नहीं है।</strong>
+        <div>नई सूचना यहाँ जोड़ी जा सकती है।</div>
+      </div>
+    </section>
+
+    <section class="card" id="links">
+      <h2>महत्वपूर्ण लिंक</h2>
+      <div class="grid">
+        <a class="link-card" href="https://www.basiceducation.up.gov.in/" target="_blank" rel="noopener noreferrer">
+          बेसिक शिक्षा विभाग, उत्तर प्रदेश
+          <span>विभाग की वेबसाइट खोलें</span>
+        </a>
+        <a class="link-card" href="https://ehrms.upsdc.gov.in/" target="_blank" rel="noopener noreferrer">
+          मानव संपदा पोर्टल
+          <span>कर्मचारी सेवाओं के लिए</span>
+        </a>
+        <a class="link-card" href="https://www.google.com/" target="_blank" rel="noopener noreferrer">
+          Google
+          <span>वेब पर खोजें</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="card" id="about">
+      <h2>हमारे बारे में</h2>
+      <p>
+        इस वेबसाइट का उद्देश्य उपयोगी जानकारी और संसाधनों को सरल तरीके से प्रस्तुत करना है।
+        वेबसाइट की सामग्री और संपर्क विवरण आवश्यकता के अनुसार अपडेट किए जा सकते हैं।
+      </p>
+      <p class="small">संपर्क ईमेल: यहाँ अपना ईमेल पता जोड़ें।</p>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Office Kasganj · सभी अधिकार सुरक्षित
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
